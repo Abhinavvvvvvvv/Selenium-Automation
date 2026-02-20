@@ -1,0 +1,21 @@
+{
+  "name": "selenium-automation-comparison",
+  "version": "1.0.0",
+  "description": "Selenium Node.js Automation Framework - SauceDemo",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/**/*.js --timeout 60000 --exit --reporter mochawesome --reporter-options reportDir=reports,reportFilename=selenium-report,overwrite=true,html=true,json=false",
+    "test:login": "mocha tests/login/loginTest.js --timeout 60000 --exit",
+    "test:inventory": "mocha tests/inventory/inventoryTest.js --timeout 60000 --exit",
+    "test:cart": "mocha tests/cart/cartTest.js --timeout 60000 --exit"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "mochawesome": "^7.1.4"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.17.0"
+  }
+}
